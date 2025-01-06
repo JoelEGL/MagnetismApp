@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MagnetismApp</string>
+    <string name="str_item_compass">Compass</string>
+    <string name="str_item_graph">Graph</string>
+    <string name="str_item_detector">Detector</string>
+    <string name="str_item_anomaly_detector">Anomaly Detector</string>
+    <string name="str_item_long_term_analysis">Long-Term Analysis</string>
+    <string name="nav_open">Open</string>
+    <string name="nav_close">Close</string>
+    <string name="str_image_compass_outline">Compass Outline</string>
+    <string name="str_image_compass_needle">Compass Needle</string>
+
+    <string-array name="direction_choice">
+        <item>X-Values</item>
+        <item>Y-Values</item>
+        <item>Z-Values</item>
+        <item>Total-Values</item>
+    </string-array>
+
+    <string-array name="time_choice">
+        <item>1 Hour</item>
+        <item>1 Day</item>
+        <item>1 Week</item>
+        <item>1 Month</item>
+    </string-array>
+</resources>

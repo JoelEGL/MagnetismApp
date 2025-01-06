@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+             xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/fragment_Compass">
+    <fragment
+        android:id="@+id/fragment_Compass"
+        android:name="me.joel.magnetismapp.fragments.Fragment_Compass"
+        android:label="fragment__compass"
+        tools:layout="@layout/fragment__compass" />
+    <fragment
+        android:id="@+id/fragment_Graph"
+        android:name="me.joel.magnetismapp.fragments.Fragment_Graph"
+        android:label="fragment__graph"
+        tools:layout="@layout/fragment__graph" />
+    <fragment
+        android:id="@+id/fragment_Detector"
+        android:name="me.joel.magnetismapp.fragments.Fragment_Detector"
+        android:label="fragment__detector"
+        tools:layout="@layout/fragment__detector" />
+    <fragment
+        android:id="@+id/fragment_Anomaly_Detector"
+        android:name="me.joel.magnetismapp.fragments.Fragment_Anomaly_Detector"
+        android:label="fragment__anomaly__detector"
+        tools:layout="@layout/fragment__anomaly__detector" />
+    <fragment
+        android:id="@+id/fragment_Analysis"
+        android:name="me.joel.magnetismapp.fragments.Fragment_Analysis"
+        android:label="fragment__analysis"
+        tools:layout="@layout/fragment__analysis" />
+</navigation>
